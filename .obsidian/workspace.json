@@ -1,0 +1,252 @@
+{
+  "main": {
+    "id": "425ce51f813db07b",
+    "type": "split",
+    "children": [
+      {
+        "id": "004f6e53977d37f5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0967ad063474d578",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "思维链锻炼/🔗 思维链记录：荣格《心理类型》高效阅读策略.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "🔗 思维链记录：荣格《心理类型》高效阅读策略"
+            }
+          },
+          {
+            "id": "445f89ce7b3ff99c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "工作/工作思路.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "工作思路"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "407cdd87f6544c2a",
+    "type": "split",
+    "children": [
+      {
+        "id": "9d948ce91847aa58",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ab68dea1fa08789c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "79e4636ddfae2459",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "126c7807384ff54a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 266.5
+  },
+  "right": {
+    "id": "9869d3d4ff974184",
+    "type": "split",
+    "children": [
+      {
+        "id": "fd1656ba7bcc261d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a79a7def7244b61a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "工作/工作思路.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "工作思路 的反向链接列表"
+            }
+          },
+          {
+            "id": "1e1a207e51f64399",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "读书感悟/《荣格》.canvas",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "《荣格》 的出链列表"
+            }
+          },
+          {
+            "id": "87c50d1d0da3f4ac",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "2e09e06f18c25dbb",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "67e0d77d2c69fa80",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "《心理类型》深度解读报告.pdf",
+                "followCursor": false,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "《心理类型》深度解读报告 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:创建新数据库": false
+    }
+  },
+  "active": "445f89ce7b3ff99c",
+  "lastOpenFiles": [
+    "工作/工作思路.png",
+    "工作/工作思路.md",
+    "思维链锻炼/🔗 思维链记录：荣格《心理类型》高效阅读策略.md",
+    "日记/2026-01-11.md",
+    "思维链锻炼/思维链锻炼模板.md",
+    "工作",
+    "Clippings/我想跟你讨论一下荣格写的《心理类型》这本书。.md",
+    "读书感悟/《荣格》.canvas",
+    "读书感悟/《心理类型》深度解读报告.pdf",
+    "荣格读书顺序.md",
+    "Pasted image 20260112121032.png",
+    "Pasted image 20260112121037.png",
+    "荣格思维图.md",
+    "读书感悟/Pasted image 20260112121003.png",
+    "Pasted image 20260112120938.png",
+    "未命名.canvas",
+    "未命名.base",
+    "思维链锻炼",
+    "商业学习/全维价值共振模型：升维思考，降维落地.md",
+    "商业学习/全息决策立方体：时空、成本与风险的三维博弈.md",
+    "商业学习",
+    "Ai学习相关/沟通的终极挑战：上下文限制与思维链博弈.md",
+    "智能体工作流设计.md",
+    "Ai学习相关/AI编程工具高阶实践.canvas",
+    "Ai Canvas/荣格心理类型/荣格心理类型.canvas",
+    "Ai学习相关/AI 增强开发实战指南.canvas",
+    "Ai学习相关",
+    "Ai Canvas/酷睿程业务关系梳理.canvas",
+    "酷睿程业务关系梳理.canvas",
+    "Ai Canvas/红楼梦人物关系图.canvas",
+    "Ai Canvas/荣格心理类型/外倾思维型.md",
+    "Ai Canvas/荣格心理类型数据库.base",
+    "Ai Canvas/荣格心理类型/荣格心理类型数据库.base",
+    "Ai Canvas/荣格心理类型/荣格心理类型核心概念.md",
+    "Ai Canvas/荣格心理类型核心概念.md",
+    "Ai Canvas/荣格心理类型.canvas",
+    "荣格心理类型数据库.md",
+    "Ai Canvas/荣格心理类型/内倾思维型.md",
+    "Ai Canvas/荣格心理类型/内倾直觉型.md",
+    "Ai Canvas/荣格心理类型/外倾直觉型.md",
+    "Ai Canvas/荣格心理类型/内倾感觉型.md",
+    "Ai Canvas/荣格心理类型/外倾感觉型.md",
+    "Ai Canvas/荣格心理类型/内倾情感型.md",
+    "Ai Canvas/荣格心理类型/外倾情感型.md",
+    "Ai Canvas/荣格心理类型",
+    "Ai Canvas",
+    "日记/2026-01-09.md",
+    "荣格.md",
+    "Gemini.md"
+  ]
+}
